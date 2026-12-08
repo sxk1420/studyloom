@@ -1,0 +1,84 @@
+┌─────────┬───────────┬──────────┬──────────┬──────────┬────────┬──────┐
+│ (index) │ elapsedMs │ switches │ hiddenMs │ expected │ actual │ pass │
+├─────────┼───────────┼──────────┼──────────┼──────────┼────────┼──────┤
+│ 0       │ 299999    │ 0        │ 0        │ false    │ false  │ true │
+│ 1       │ 299999    │ 0        │ 119999   │ false    │ false  │ true │
+│ 2       │ 299999    │ 0        │ 120000   │ false    │ false  │ true │
+│ 3       │ 299999    │ 0        │ 120001   │ false    │ false  │ true │
+│ 4       │ 299999    │ 2        │ 0        │ false    │ false  │ true │
+│ 5       │ 299999    │ 2        │ 119999   │ false    │ false  │ true │
+│ 6       │ 299999    │ 2        │ 120000   │ false    │ false  │ true │
+│ 7       │ 299999    │ 2        │ 120001   │ false    │ false  │ true │
+│ 8       │ 299999    │ 3        │ 0        │ false    │ false  │ true │
+│ 9       │ 299999    │ 3        │ 119999   │ false    │ false  │ true │
+│ 10      │ 299999    │ 3        │ 120000   │ false    │ false  │ true │
+│ 11      │ 299999    │ 3        │ 120001   │ false    │ false  │ true │
+│ 12      │ 299999    │ 4        │ 0        │ false    │ false  │ true │
+│ 13      │ 299999    │ 4        │ 119999   │ false    │ false  │ true │
+│ 14      │ 299999    │ 4        │ 120000   │ false    │ false  │ true │
+│ 15      │ 299999    │ 4        │ 120001   │ false    │ false  │ true │
+│ 16      │ 300000    │ 0        │ 0        │ false    │ false  │ true │
+│ 17      │ 300000    │ 0        │ 119999   │ false    │ false  │ true │
+│ 18      │ 300000    │ 0        │ 120000   │ true     │ true   │ true │
+│ 19      │ 300000    │ 0        │ 120001   │ true     │ true   │ true │
+│ 20      │ 300000    │ 2        │ 0        │ false    │ false  │ true │
+│ 21      │ 300000    │ 2        │ 119999   │ false    │ false  │ true │
+│ 22      │ 300000    │ 2        │ 120000   │ true     │ true   │ true │
+│ 23      │ 300000    │ 2        │ 120001   │ true     │ true   │ true │
+│ 24      │ 300000    │ 3        │ 0        │ true     │ true   │ true │
+│ 25      │ 300000    │ 3        │ 119999   │ true     │ true   │ true │
+│ 26      │ 300000    │ 3        │ 120000   │ true     │ true   │ true │
+│ 27      │ 300000    │ 3        │ 120001   │ true     │ true   │ true │
+│ 28      │ 300000    │ 4        │ 0        │ true     │ true   │ true │
+│ 29      │ 300000    │ 4        │ 119999   │ true     │ true   │ true │
+│ 30      │ 300000    │ 4        │ 120000   │ true     │ true   │ true │
+│ 31      │ 300000    │ 4        │ 120001   │ true     │ true   │ true │
+│ 32      │ 300001    │ 0        │ 0        │ false    │ false  │ true │
+│ 33      │ 300001    │ 0        │ 119999   │ false    │ false  │ true │
+│ 34      │ 300001    │ 0        │ 120000   │ true     │ true   │ true │
+│ 35      │ 300001    │ 0        │ 120001   │ true     │ true   │ true │
+│ 36      │ 300001    │ 2        │ 0        │ false    │ false  │ true │
+│ 37      │ 300001    │ 2        │ 119999   │ false    │ false  │ true │
+│ 38      │ 300001    │ 2        │ 120000   │ true     │ true   │ true │
+│ 39      │ 300001    │ 2        │ 120001   │ true     │ true   │ true │
+│ 40      │ 300001    │ 3        │ 0        │ true     │ true   │ true │
+│ 41      │ 300001    │ 3        │ 119999   │ true     │ true   │ true │
+│ 42      │ 300001    │ 3        │ 120000   │ true     │ true   │ true │
+│ 43      │ 300001    │ 3        │ 120001   │ true     │ true   │ true │
+│ 44      │ 300001    │ 4        │ 0        │ true     │ true   │ true │
+│ 45      │ 300001    │ 4        │ 119999   │ true     │ true   │ true │
+│ 46      │ 300001    │ 4        │ 120000   │ true     │ true   │ true │
+│ 47      │ 300001    │ 4        │ 120001   │ true     │ true   │ true │
+│ 48      │ 600000    │ 0        │ 0        │ false    │ false  │ true │
+│ 49      │ 600000    │ 0        │ 119999   │ false    │ false  │ true │
+│ 50      │ 600000    │ 0        │ 120000   │ true     │ true   │ true │
+│ 51      │ 600000    │ 0        │ 120001   │ true     │ true   │ true │
+│ 52      │ 600000    │ 2        │ 0        │ false    │ false  │ true │
+│ 53      │ 600000    │ 2        │ 119999   │ false    │ false  │ true │
+│ 54      │ 600000    │ 2        │ 120000   │ true     │ true   │ true │
+│ 55      │ 600000    │ 2        │ 120001   │ true     │ true   │ true │
+│ 56      │ 600000    │ 3        │ 0        │ true     │ true   │ true │
+│ 57      │ 600000    │ 3        │ 119999   │ true     │ true   │ true │
+│ 58      │ 600000    │ 3        │ 120000   │ true     │ true   │ true │
+│ 59      │ 600000    │ 3        │ 120001   │ true     │ true   │ true │
+│ 60      │ 600000    │ 4        │ 0        │ true     │ true   │ true │
+│ 61      │ 600000    │ 4        │ 119999   │ true     │ true   │ true │
+│ 62      │ 600000    │ 4        │ 120000   │ true     │ true   │ true │
+│ 63      │ 600000    │ 4        │ 120001   │ true     │ true   │ true │
+└─────────┴───────────┴──────────┴──────────┴──────────┴────────┴──────┘
+
+=== A3 EXPERIMENT 1 ===
+Total combinations: 64
+Passed: 64
+Failed: 0
+Agreement with specification: 100.00%
+Positive inferences: 36
+Abstentions: 28
+┌─────────┬───────────┬───────┬──────────┬─────────┬────────┐
+│ (index) │ elapsedMs │ cases │ positive │ abstain │ passed │
+├─────────┼───────────┼───────┼──────────┼─────────┼────────┤
+│ 0       │ 299999    │ 16    │ 0        │ 16      │ 16     │
+│ 1       │ 300000    │ 16    │ 12       │ 4       │ 16     │
+│ 2       │ 300001    │ 16    │ 12       │ 4       │ 16     │
+│ 3       │ 600000    │ 16    │ 12       │ 4       │ 16     │
+└─────────┴───────────┴───────┴──────────┴─────────┴────────┘

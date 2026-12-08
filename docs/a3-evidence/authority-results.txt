@@ -1,0 +1,23 @@
+[32m✔ A3: no shorter-block suggestion at 5 minutes [90m(119.757791ms)[39m[39m
+[32m✔ A3: no shorter-block suggestion at 10 minutes [90m(30.570042ms)[39m[39m
+[32m✔ A3: no shorter-block suggestion at 15 minutes [90m(24.540917ms)[39m[39m
+[32m✔ A3: suggestion preserves 16 until confirmation [90m(21.085708ms)[39m[39m
+[32m✔ A3: accept and undo restore 16 [90m(34.270208ms)[39m[39m
+[32m✔ A3: rejection preserves 16 [90m(22.348208ms)[39m[39m
+[32m✔ A3: suggestion preserves 25 until confirmation [90m(19.558459ms)[39m[39m
+[32m✔ A3: accept and undo restore 25 [90m(32.272375ms)[39m[39m
+[32m✔ A3: rejection preserves 25 [90m(22.4725ms)[39m[39m
+[32m✔ A3: suggestion preserves 42 until confirmation [90m(22.326584ms)[39m[39m
+[32m✔ A3: accept and undo restore 42 [90m(36.467333ms)[39m[39m
+[32m✔ A3: rejection preserves 42 [90m(18.137292ms)[39m[39m
+[32m✔ A3: suggestion preserves 240 until confirmation [90m(18.120792ms)[39m[39m
+[32m✔ A3: accept and undo restore 240 [90m(29.205459ms)[39m[39m
+[32m✔ A3: rejection preserves 240 [90m(17.787166ms)[39m[39m
+[34mℹ tests 15[39m
+[34mℹ suites 0[39m
+[34mℹ pass 15[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 811.685917[39m

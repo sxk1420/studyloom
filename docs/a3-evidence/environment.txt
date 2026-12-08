@@ -1,0 +1,6 @@
+Tue Dec  8 17:26:39 GMT 2026
+v24.9.0
+11.6.0
+a3-evaluation
+09b74b4de312013b5f0063c5bd8c44ffdd2961de
+Darwin arm64

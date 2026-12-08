@@ -1,0 +1,110 @@
+
+> studyloom@0.1.0 test
+> node --test tests/*.test.mjs
+
+{"scenario":"Hypothetical productive reading","elapsedMs":300000,"switches":3,"hiddenMs":30000,"suggest":true}
+{"scenario":"Hypothetical social media browsing","elapsedMs":300000,"switches":3,"hiddenMs":30000,"suggest":true}
+{"scenario":"Hypothetical focused study","elapsedMs":300000,"switches":0,"hiddenMs":0,"suggest":false}
+{"scenario":"Hypothetical off-screen distraction","elapsedMs":300000,"switches":0,"hiddenMs":0,"suggest":false}
+[32m✔ A3: productive and unrelated departures are indistinguishable [90m(7.674ms)[39m[39m
+[32m✔ A3: focused study and off-screen distraction are indistinguishable [90m(0.180042ms)[39m[39m
+[32m✔ A3: no shorter-block suggestion at 5 minutes [90m(129.252791ms)[39m[39m
+[32m✔ A3: no shorter-block suggestion at 10 minutes [90m(43.196208ms)[39m[39m
+[32m✔ A3: no shorter-block suggestion at 15 minutes [90m(43.904625ms)[39m[39m
+[32m✔ A3: suggestion preserves 16 until confirmation [90m(23.104875ms)[39m[39m
+[32m✔ A3: accept and undo restore 16 [90m(36.2005ms)[39m[39m
+[32m✔ A3: rejection preserves 16 [90m(24.724458ms)[39m[39m
+[32m✔ A3: suggestion preserves 25 until confirmation [90m(21.129ms)[39m[39m
+[32m✔ A3: accept and undo restore 25 [90m(31.337083ms)[39m[39m
+[32m✔ A3: rejection preserves 25 [90m(22.0165ms)[39m[39m
+[32m✔ A3: suggestion preserves 42 until confirmation [90m(19.584875ms)[39m[39m
+[32m✔ A3: accept and undo restore 42 [90m(33.6845ms)[39m[39m
+[32m✔ A3: rejection preserves 42 [90m(19.077209ms)[39m[39m
+[32m✔ A3: suggestion preserves 240 until confirmation [90m(33.719291ms)[39m[39m
+[32m✔ A3: accept and undo restore 240 [90m(63.191208ms)[39m[39m
+[32m✔ A3: rejection preserves 240 [90m(34.447917ms)[39m[39m
+{"scenario":"Normal observation","elapsedMs":300000,"hiddenMs":30000,"switches":3,"suggest":true}
+{"scenario":"Manual pause","elapsedMs":240000,"hiddenMs":30000,"switches":3,"suggest":false}
+{"scenario":"Observation disabled","elapsedMs":300000,"hiddenMs":0,"switches":0,"suggest":false}
+{"scenario":"Prolonged departure","elapsedMs":300000,"hiddenMs":120000,"switches":1,"suggest":true}
+{"scenario":"Duplicate visibility events","elapsedMs":300000,"hiddenMs":20000,"switches":1,"suggest":false}
+{"scenario":"Departures during pause","elapsedMs":300000,"hiddenMs":0,"switches":0,"suggest":false}
+{"scenario":"Two short departures","elapsedMs":300000,"hiddenMs":20000,"switches":2,"suggest":false}
+[32m✔ A3: normal observation [90m(3.721459ms)[39m[39m
+[32m✔ A3: manual pause excludes inactive time [90m(3.349916ms)[39m[39m
+[32m✔ A3: observation disabled [90m(0.3035ms)[39m[39m
+[32m✔ A3: prolonged single departure [90m(0.169667ms)[39m[39m
+[32m✔ A3: duplicate visibility events [90m(0.1695ms)[39m[39m
+[32m✔ A3: departures during manual pause [90m(0.386584ms)[39m[39m
+[32m✔ A3: two short departures [90m(0.2625ms)[39m[39m
+[32m✔ balanced hour accounts for study, break and unused time [90m(2.231042ms)[39m[39m
+[32m✔ 20-minute session exposes unfinished work [90m(0.352583ms)[39m[39m
+[32m✔ explicit priority overrides score [90m(0.172291ms)[39m[39m
+[32m✔ completed and excluded tasks are omitted [90m(0.106125ms)[39m[39m
+[32m✔ empty list uses no time [90m(0.06425ms)[39m[39m
+[32m✔ rejects invalid inputs and duplicate IDs [90m(0.187792ms)[39m[39m
+[32m✔ every budget and cap preserves time and allocation invariants [90m(46.826125ms)[39m[39m
+[32m✔ insufficient observation abstains even with many departures [90m(0.100542ms)[39m[39m
+[32m✔ adaptation respects exact threshold boundaries [90m(0.061041ms)[39m[39m
+[32m✔ timer excludes pauses and counts page departures once [90m(0.155375ms)[39m[39m
+[32m✔ observation off collects no hidden time or departures [90m(0.075083ms)[39m[39m
+[32m✔ departures during manual pause are not counted [90m(0.057875ms)[39m[39m
+[32m✔ planning preference changes order for a real urgency-confidence tradeoff [90m(0.131792ms)[39m[39m
+[32m✔ review previews progress without mutating the current plan [90m(0.339083ms)[39m[39m
+[32m✔ finished review removes task from scheduling but retains it for reopening [90m(0.137958ms)[39m[39m
+[32m✔ need-more-time review supports increased estimates and rejects invalid reviews [90m(0.521875ms)[39m[39m
+[32m✔ manual maximum blocks reject fractions and out-of-range values [90m(0.241ms)[39m[39m
+[32m✔ imports a Studyloom export without modifying its original inputs [90m(1.134125ms)[39m[39m
+[32m✔ ignores exported observations, decisions and calculated plans [90m(0.121292ms)[39m[39m
+[32m✔ rejects malformed, unrelated, oversized and invalid exports [90m(1.773125ms)[39m[39m
+[32m✔ initial plan and short-session demo show accurate totals [90m(111.212292ms)[39m[39m
+[32m✔ preference switches actual task order and explicit override still wins [90m(93.806875ms)[39m[39m
+[32m✔ adaptation feedback reflects manual changes and undo [90m(49.18275ms)[39m[39m
+[32m✔ rejecting adaptation leaves settings unchanged [90m(19.091583ms)[39m[39m
+[32m✔ task actions preserve focus and deletion chooses a useful fallback [90m(44.617083ms)[39m[39m
+[32m✔ saving literal HTML does not create markup and focuses Edit [90m(22.776709ms)[39m[39m
+[32m✔ invalid budget restores the previous setting [90m(13.894375ms)[39m[39m
+[32m✔ timer selection survives changes while the selected task remains scheduled [90m(29.996542ms)[39m[39m
+[32m✔ timer pauses, resumes and finishes without implicitly completing work [90m(29.155834ms)[39m[39m
+[32m✔ synthetic visibility signals trigger the live-path suggestion after threshold [90m(21.122542ms)[39m[39m
+[32m✔ automatic timer completion makes review available [90m(46.884917ms)[39m[39m
+[32m✔ review preview and cancel leave estimates unchanged [90m(63.484083ms)[39m[39m
+[32m✔ applying progress updates the estimate and undo restores it [90m(50.827083ms)[39m[39m
+[32m✔ finished review requires apply and completion is undoable [90m(37.999041ms)[39m[39m
+[32m✔ changing review input invalidates the preview and supports more work [90m(33.306792ms)[39m[39m
+[32m✔ invalid remaining work cannot be applied [90m(23.415333ms)[39m[39m
+[32m✔ removed active task cannot accidentally review a replacement [90m(23.481042ms)[39m[39m
+[32m✔ simulated example cannot modify task progress through live review [90m(14.890125ms)[39m[39m
+[32m✔ forget removes evidence, decisions, review access and undo [90m(22.13ms)[39m[39m
+[32m✔ saving is opt-in and stores only tasks and planning settings [90m(18.704291ms)[39m[39m
+[32m✔ saved copy survives a new page and requires explicit restore [90m(36.045417ms)[39m[39m
+[32m✔ later edits do not autosave and restore supports undo [90m(28.123166ms)[39m[39m
+[32m✔ deleting saved data leaves current tasks but removes it across reloads [90m(38.880667ms)[39m[39m
+[32m✔ corrupt saved data is not restored and can be deleted [90m(23.27425ms)[39m[39m
+[32m✔ storage write failure is reported without losing the current plan [90m(11.559459ms)[39m[39m
+[32m✔ restoring is disabled during a live block and allowed after finish [90m(18.236083ms)[39m[39m
+[32m✔ forget observations does not delete explicitly saved tasks [90m(21.239ms)[39m[39m
+[32m✔ other-tab deletion updates saved status without changing current tasks [90m(12.521208ms)[39m[39m
+[32m✔ undo during a running block preserves progress review [90m(38.281208ms)[39m[39m
+[32m✔ undo during a paused block preserves progress review [90m(50.453958ms)[39m[39m
+[32m✔ undoing removal restores the original timed task for automatic review [90m(34.950958ms)[39m[39m
+[32m✔ undo cannot attach a timed task to a replacement with the same numeric ID [90m(30.312125ms)[39m[39m
+[32m✔ deadline wording is consistent in cards and explanations [90m(41.536833ms)[39m[39m
+[32m✔ import preview explains deadlines and cancel preserves current tasks [90m(16.961958ms)[39m[39m
+[32m✔ manual block maximum updates the plan and undo restores the previous limit [90m(18.795458ms)[39m[39m
+[32m✔ invalid manual maximum restores the last valid value [90m(16.543833ms)[39m[39m
+[32m✔ adaptation never increases a short custom maximum and undo restores a long one [90m(46.148542ms)[39m[39m
+[32m✔ custom block maximum survives save restore and confirmed import [90m(43.166875ms)[39m[39m
+[32m✔ saved plans round-trip tasks, flags and settings [90m(2.856875ms)[39m[39m
+[32m✔ saved data whitelists fields and never persists observations or inferred decisions [90m(0.601375ms)[39m[39m
+[32m✔ malformed versions, timestamps, task flags and duplicate IDs are rejected [90m(0.209375ms)[39m[39m
+[32m✔ excessive payloads and ambiguous first priorities are rejected [90m(0.071959ms)[39m[39m
+[32m✔ relative deadlines are preserved without inventing new dates [90m(0.081125ms)[39m[39m
+[34mℹ tests 87[39m
+[34mℹ suites 0[39m
+[34mℹ pass 87[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 1874.879875[39m

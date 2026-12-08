@@ -1,0 +1,22 @@
+{"scenario":"Normal observation","elapsedMs":300000,"hiddenMs":30000,"switches":3,"suggest":true}
+{"scenario":"Manual pause","elapsedMs":240000,"hiddenMs":30000,"switches":3,"suggest":false}
+{"scenario":"Observation disabled","elapsedMs":300000,"hiddenMs":0,"switches":0,"suggest":false}
+{"scenario":"Prolonged departure","elapsedMs":300000,"hiddenMs":120000,"switches":1,"suggest":true}
+{"scenario":"Duplicate visibility events","elapsedMs":300000,"hiddenMs":20000,"switches":1,"suggest":false}
+{"scenario":"Departures during pause","elapsedMs":300000,"hiddenMs":0,"switches":0,"suggest":false}
+{"scenario":"Two short departures","elapsedMs":300000,"hiddenMs":20000,"switches":2,"suggest":false}
+[32m✔ A3: normal observation [90m(0.929625ms)[39m[39m
+[32m✔ A3: manual pause excludes inactive time [90m(0.399625ms)[39m[39m
+[32m✔ A3: observation disabled [90m(0.077ms)[39m[39m
+[32m✔ A3: prolonged single departure [90m(0.067417ms)[39m[39m
+[32m✔ A3: duplicate visibility events [90m(0.069875ms)[39m[39m
+[32m✔ A3: departures during manual pause [90m(0.064667ms)[39m[39m
+[32m✔ A3: two short departures [90m(0.069041ms)[39m[39m
+[34mℹ tests 7[39m
+[34mℹ suites 0[39m
+[34mℹ pass 7[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 40.860292[39m

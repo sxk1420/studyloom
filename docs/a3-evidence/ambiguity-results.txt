@@ -1,0 +1,14 @@
+{"scenario":"Hypothetical productive reading","elapsedMs":300000,"switches":3,"hiddenMs":30000,"suggest":true}
+{"scenario":"Hypothetical social media browsing","elapsedMs":300000,"switches":3,"hiddenMs":30000,"suggest":true}
+{"scenario":"Hypothetical focused study","elapsedMs":300000,"switches":0,"hiddenMs":0,"suggest":false}
+{"scenario":"Hypothetical off-screen distraction","elapsedMs":300000,"switches":0,"hiddenMs":0,"suggest":false}
+[32m✔ A3: productive and unrelated departures are indistinguishable [90m(0.901541ms)[39m[39m
+[32m✔ A3: focused study and off-screen distraction are indistinguishable [90m(0.09825ms)[39m[39m
+[34mℹ tests 2[39m
+[34mℹ suites 0[39m
+[34mℹ pass 2[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 42.043916[39m
